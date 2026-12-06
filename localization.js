@@ -1,5 +1,65 @@
 (() => {
   const ENGLISH = Object.freeze({
+    "번역 엔진": "Translation engine",
+    "자동 (macOS: Apple 번역 / 그 외: Amazon Bedrock)":
+      "Automatic (Apple Translation on macOS, Amazon Bedrock elsewhere)",
+    "Apple 번역 (macOS)": "Apple Translation (macOS)",
+    "Bergamot (기기 안 번역)": "Bergamot (on-device)",
+    "Apple 번역은 macOS 15 이상과 네이티브 헬퍼가 필요합니다. Bergamot은 macOS와 Windows에서 고를 수 있고, 모델은 첫 사용 때 내려받아 이 브라우저에 저장합니다. 로컬 엔진은 번역 스타일을 적용하지 않습니다.":
+      "Apple Translation needs macOS 15 or later and the native helper. You can choose Bergamot on macOS and Windows; its models are downloaded on first use and stored in this browser. Local engines do not apply the translation style setting.",
+    "macOS 번역 헬퍼": "macOS translation helper",
+    "Apple 번역은 페이지 내용을 외부로 보내지 않습니다. 헬퍼 설치: native/macos/install.sh":
+      "Apple Translation does not send page content off the device. Helper setup: native/macos/install.sh",
+    "헬퍼 상태 확인": "Check helper status",
+    "Bergamot 언어 모델": "Bergamot language model",
+    "모델은 Mozilla의 공개 모델 저장소에서 내려받습니다. 언어 쌍에 따라 수십~수백 MB이며, 내려받은 뒤에는 번역 내용이 기기 밖으로 나가지 않습니다. 자동 감지 모드에서는 첫 번역 때 필요한 모델을 받습니다.":
+      "Models come from Mozilla's public model repository. A language pair can be tens to hundreds of MB. After the download, translated content does not leave the device. In automatic detection mode the needed model is downloaded on the first translation.",
+    "모델 내려받기": "Download model",
+    "미리 받으려면 원문 언어를 선택하세요. 자동 감지 모드에서는 첫 번역 때 받습니다.":
+      "Choose a source language to download in advance. In automatic detection mode the model is downloaded on the first translation.",
+    "로컬 엔진은 번역 스타일을 적용하지 않습니다.":
+      "Local engines do not apply the translation style setting.",
+    "macOS 번역 헬퍼를 설치해 주세요.": "Install the macOS translation helper.",
+    "macOS 번역 헬퍼를 설치해 주세요. 설정에서 설치 방법을 볼 수 있습니다.":
+      "Install the macOS translation helper. Setup instructions are in the settings page.",
+    "Bergamot 모델 다운로드 권한이 필요합니다.":
+      "Permission to download Bergamot models is required.",
+    "Bergamot 모델 다운로드 권한이 필요합니다. 설정에서 허용해 주세요.":
+      "Permission to download Bergamot models is required. Allow it in the settings page.",
+    "Bergamot 모델을 내려받으려면 모델 저장소 접근 권한이 필요합니다.":
+      "Downloading Bergamot models requires access to the model repository.",
+    "Bergamot 모델 저장소 접근 권한이 필요합니다.":
+      "Access to the Bergamot model repository is required.",
+    "모델을 내려받는 중…": "Downloading model…",
+    "준비 완료": "Ready",
+    "macOS 번역 헬퍼가 정상적으로 응답합니다.":
+      "The macOS translation helper responded successfully.",
+    "Bergamot 엔진을 사용할 수 있습니다.": "The Bergamot engine is available.",
+    "Apple 번역은 macOS에서만 사용할 수 있습니다.":
+      "Apple Translation is available only on macOS.",
+    "Bergamot은 macOS와 Windows에서 사용할 수 있습니다.":
+      "Bergamot is available on macOS and Windows.",
+    "원문 언어를 자동으로 감지하지 못했습니다. 원문 언어를 직접 선택해 주세요.":
+      "The source language could not be detected. Choose the source language manually.",
+    "macOS 번역 헬퍼를 찾을 수 없습니다. native/macos/install.sh를 실행해 주세요.":
+      "The macOS translation helper was not found. Run native/macos/install.sh.",
+    "macOS 번역 헬퍼 응답이 없습니다.": "The macOS translation helper did not respond.",
+    "Bergamot 응답이 없습니다. 모델 다운로드를 확인해 주세요.":
+      "Bergamot did not respond. Check the model download.",
+    "이 브라우저에서는 Bergamot을 사용할 수 없습니다.":
+      "Bergamot is not available in this browser.",
+    "원문 언어를 자동으로 감지하는 동안에는 모델을 미리 받을 수 없습니다. 원문 언어를 선택해 주세요.":
+      "Models cannot be downloaded in advance while the source language is automatic. Choose a source language.",
+    "선택한 언어 조합을 이 엔진에서 사용할 수 없습니다.":
+      "This engine does not support the selected language pair.",
+    "macOS에서 지원하지 않는 언어 조합입니다.":
+      "This language pair is not supported on macOS.",
+    "macOS에 해당 번역 언어가 설치되어 있지 않습니다. 시스템 설정에서 번역 언어를 내려받은 뒤 다시 시도해 주세요.":
+      "That translation language is not installed on macOS. Download it in System Settings and try again.",
+    "설정을 저장했습니다. Apple 번역을 사용합니다.":
+      "Settings saved. Using Apple Translation.",
+    "설정을 저장했습니다. Bergamot을 사용합니다.":
+      "Settings saved. Using Bergamot.",
     "페이지와 문맥을 잇는 번역": "Translation that keeps page context",
     "사이드바 열기": "Open side panel",
     "설정": "Settings",
@@ -106,7 +166,6 @@
     "탭 연결 없음": "No tab connected",
     "번역 대기 중": "Ready to translate",
     "미리보기 · Bedrock 요청 없음": "Preview · No Bedrock request",
-    "VertaPane 데모": "VertaPane demo",
     "캐시 · 추가 토큰 0": "Cache · 0 additional tokens",
     "VertaPane 번역": "VertaPane translation",
     "제거": "Remove",
@@ -346,7 +405,7 @@
       "Review and accept the data processing notice in settings.",
     "Bedrock API 키를 입력해 주세요.": "Enter a Bedrock API key.",
     "연결에 실패했습니다.": "Connection failed.",
-    "데모 모드가 정상적으로 동작합니다.": "Demo mode is working.",
+    "미리보기 모드가 정상적으로 동작합니다.": "Preview mode is working.",
     "페이지 번역 모델 ID를 입력해 주세요.": "Enter a page translation model ID.",
     "Bedrock 리전을 하나 이상 선택해 주세요.": "Select at least one Bedrock region.",
     "비교할 모델을 하나 이상 선택해 주세요.": "Select at least one comparison model.",
@@ -387,6 +446,8 @@
     "번역 요청에 실패했습니다.": "Translation request failed.",
     "번역 결과가 비어 있습니다.": "The translation result is empty.",
     "번역이 완료되었습니다.": "Translation completed.",
+    "미리보기 모드에서는 번역하지 않고 원문을 그대로 둡니다.":
+      "Preview mode leaves the original text as it is instead of translating it.",
     "기록에서 불러옴": "Loaded from history",
     "긴 기록은 일부만 보관되었습니다.": "Only part of this long record was retained.",
     "기록을 불러왔습니다.": "History item loaded.",
@@ -581,6 +642,10 @@
         .replace(/([\d.,]+)곳/g, "$1 regions")
         .replace(/Bedrock 네트워크 연결에 실패했습니다:/g, "Bedrock network connection failed:")
         .replace(/Amazon Bedrock 요청 실패/g, "Amazon Bedrock request failed")
+        .replace(/이 엔진은 (.+) 번역을 지원하지 않습니다\./g, "This engine does not support $1 translation.")
+        .replace(/이 엔진은 (.+) 원문을 지원하지 않습니다\./g, "This engine does not support $1 source text.")
+        .replace(/Apple 번역 · 기기 안 · /g, "Apple Translation · On-device · ")
+        .replace(/Bergamot · 기기 안 · /g, "Bergamot · On-device · ")
         .replace(/현재 화면 번역 중/g, "Translating visible content")
         .replace(/전체 페이지 번역 중/g, "Translating entire page")
         .replace(/선택 문장 번역 중/g, "Translating selected text")
@@ -615,7 +680,11 @@
       .replace(/Requests failed in ([\d.,]+) selected Bedrock regions\./g, "선택한 Bedrock 리전 $1곳에서 요청하지 못했습니다.")
       .replace(/([\d.,]+) regions/g, "$1곳")
       .replace(/Bedrock network connection failed:/g, "Bedrock 네트워크 연결에 실패했습니다:")
-      .replace(/Amazon Bedrock request failed/g, "Amazon Bedrock 요청 실패")
+      .replace(/Amazon Bedrock 요청 실패/g, "Amazon Bedrock request failed")
+      .replace(/This engine does not support (.+) translation\./g, "이 엔진은 $1 번역을 지원하지 않습니다.")
+      .replace(/This engine does not support (.+) source text\./g, "이 엔진은 $1 원문을 지원하지 않습니다.")
+      .replace(/Apple Translation · On-device · /g, "Apple 번역 · 기기 안 · ")
+      .replace(/Bergamot · On-device · /g, "Bergamot · 기기 안 · ")
       .replace(/Translating visible content/g, "현재 화면 번역 중")
       .replace(/Translating entire page/g, "전체 페이지 번역 중")
       .replace(/Translating selected text/g, "선택 문장 번역 중")
