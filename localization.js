@@ -60,6 +60,26 @@
       "Settings saved. Using Apple Translation.",
     "설정을 저장했습니다. Bergamot을 사용합니다.":
       "Settings saved. Using Bergamot.",
+    "Amazon Bedrock을 선택하면 번역할 웹사이트 콘텐츠는 사용자가 선택한 AWS 리전의 Amazon Bedrock으로 HTTPS 전송되며, 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다.":
+      "With Amazon Bedrock, website content selected for translation is sent over HTTPS to Amazon Bedrock in your selected AWS regions, and may be retried in the next selected region on failure. With Apple Translation or Bergamot, translation is handled on this device.",
+    "Apple 번역은 VertaPane의 macOS 네이티브 헬퍼로 처리하고, Bergamot은 브라우저에 내려받은 언어 모델로 처리합니다. 두 엔진의 번역 요청에는 페이지 내용을 개발자 서버나 외부 번역 서비스로 보내지 않습니다. Bergamot 모델을 내려받을 때는 Mozilla 모델 저장소에만 접속합니다.":
+      "Apple Translation runs through VertaPane's macOS native helper, and Bergamot runs on the language model downloaded into the browser. Neither engine sends page content to a developer server or an outside translation service. Downloading a Bergamot model contacts only Mozilla's model repository.",
+    "VertaPane은 별도의 개발자 서버를 운영하지 않습니다. Amazon Bedrock을 선택하면 실제 번역 요청은 사용자의 브라우저에서 사용자가 선택한 AWS 리전의 Amazon Bedrock 엔드포인트로 직접 전송됩니다. 여러 리전을 선택한 경우 요청 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다.":
+      "VertaPane does not operate a separate developer server. With Amazon Bedrock, translation requests go directly from your browser to the Amazon Bedrock endpoint in the AWS region you selected, and may be retried in the next selected region on failure. With Apple Translation or Bergamot, translation is handled on this device.",
+    "사용자가 번역을 실행한 선택 문장, 현재 화면 또는 페이지의 표시 텍스트를 처리합니다. 사용자가 자동 번역 기능을 켠 경우 새로 표시되는 텍스트도 번역 요청에 포함될 수 있습니다. Amazon Bedrock을 선택하면 이 텍스트가 AWS로 전송되고, Apple 번역과 Bergamot을 선택하면 이 기기 안에서만 처리합니다.":
+      "Processes the selected sentence, visible content, or displayed page text you choose to translate. If automatic translation is on, newly displayed text can also be included. With Amazon Bedrock this text is sent to AWS; with Apple Translation or Bergamot it is handled only on this device.",
+    "사용자가 Amazon Bedrock으로 실제 번역을 실행하면 번역할 텍스트, 목표 언어, 원문 언어 설정과 문체 설정이 사용자가 선택한 AWS 리전의 Amazon Bedrock으로 HTTPS 전송됩니다. 여러 리전을 선택하면 오류 발생 시 다음 리전으로 동일한 번역 요청을 다시 보낼 수 있습니다. 인증을 위해 사용자가 입력한 API 키가 해당 요청의 Authorization 헤더에 사용됩니다.":
+      "When you translate with Amazon Bedrock, the text, target language, source-language setting, and style setting are sent over HTTPS to Amazon Bedrock in your selected AWS regions. With multiple regions selected, the same request may be retried in the next region after an error. The API key you entered is used in the request Authorization header.",
+    "Apple 번역을 선택하면 번역할 텍스트는 같은 Mac의 VertaPane 네이티브 헬퍼로 전달되어 Apple의 Translation 프레임워크로 처리합니다. 이 헬퍼는 VertaPane이 설치한 macOS 앱이며, 번역 요청을 외부 서버로 보내지 않습니다. 언어 모델이 설치되어 있지 않으면 macOS가 언어 다운로드를 요청할 수 있습니다.":
+      "With Apple Translation, the text goes to VertaPane's native helper on the same Mac and is processed by Apple's Translation framework. The helper is a macOS app installed by VertaPane, and it does not send translation requests to an outside server. If a language model is not installed, macOS may ask to download it.",
+    "Bergamot을 선택하면 번역할 텍스트는 확장 프로그램에 포함된 WebAssembly 엔진과 브라우저에 저장된 언어 모델로 처리합니다. 모델을 내려받는 동안에만 Mozilla의 공개 모델 저장소(firefox.settings.services.mozilla.com, firefox-settings-attachments.cdn.mozilla.net)에 접속하며, 이 요청에는 번역할 텍스트를 포함하지 않습니다. 모델을 받은 뒤 번역 내용을 외부로 보내지 않습니다.":
+      "With Bergamot, the text is processed by the WebAssembly engine bundled with the extension and the language model stored in the browser. The extension contacts Mozilla's public model repository (firefox.settings.services.mozilla.com, firefox-settings-attachments.cdn.mozilla.net) only while downloading a model, and those requests contain no text to translate. After the model is downloaded, translations are not sent outside.",
+    "선택적 모델 저장소 접근: Bergamot을 선택하고 모델을 내려받을 때 Mozilla의 모델 목록과 모델 파일에 접속하기 위해 사용":
+      "Optional model repository access: used to reach Mozilla's model list and model files when you choose Bergamot and download a model",
+    "네이티브 메시징: Apple 번역을 선택한 경우 같은 Mac의 VertaPane 네이티브 헬퍼와 번역 요청을 주고받기 위해 사용":
+      "Native messaging: used to exchange translation requests with VertaPane's native helper on the same Mac when you choose Apple Translation",
+    "오프스크린 문서: Bergamot의 WebAssembly 워커를 실행하기 위해 사용":
+      "Offscreen document: used to run Bergamot's WebAssembly worker",
     "페이지와 문맥을 잇는 번역": "Translation that keeps page context",
     "사이드바 열기": "Open side panel",
     "설정": "Settings",
