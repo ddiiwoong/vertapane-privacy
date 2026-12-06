@@ -80,6 +80,11 @@
       "Native messaging: used to exchange translation requests with VertaPane's native helper on the same Mac when you choose Apple Translation",
     "오프스크린 문서: Bergamot의 WebAssembly 워커를 실행하기 위해 사용":
       "Offscreen document: used to run Bergamot's WebAssembly worker",
+    "Bergamot 모델 다운로드 중": "Downloading Bergamot model",
+    "모델 다운로드 완료": "Model download complete",
+    "모델을 내려받는 중…": "Downloading model…",
+    "네트워크 요청 규칙: Mozilla 모델 CDN이 Chrome 기본 User-Agent를 거부하므로, 모델 파일 요청에만 User-Agent를 VertaPane으로 바꿔 보내기 위해 사용":
+      "Network request rule: Mozilla's model CDN rejects Chrome's default User-Agent, so it is changed to VertaPane only for model file requests",
     "페이지와 문맥을 잇는 번역": "Translation that keeps page context",
     "사이드바 열기": "Open side panel",
     "설정": "Settings",
@@ -666,6 +671,8 @@
         .replace(/이 엔진은 (.+) 원문을 지원하지 않습니다\./g, "This engine does not support $1 source text.")
         .replace(/Apple 번역 · 기기 안 · /g, "Apple Translation · On-device · ")
         .replace(/Bergamot · 기기 안 · /g, "Bergamot · On-device · ")
+        .replace(/모델 다운로드 (\d+)% · ([\d.]+)\/([\d.]+)MB/g, "Model download $1% · $2/$3MB")
+        .replace(/모델 다운로드 (\d+)%/g, "Model download $1%")
         .replace(/현재 화면 번역 중/g, "Translating visible content")
         .replace(/전체 페이지 번역 중/g, "Translating entire page")
         .replace(/선택 문장 번역 중/g, "Translating selected text")
@@ -705,6 +712,8 @@
       .replace(/This engine does not support (.+) source text\./g, "이 엔진은 $1 원문을 지원하지 않습니다.")
       .replace(/Apple Translation · On-device · /g, "Apple 번역 · 기기 안 · ")
       .replace(/Bergamot · On-device · /g, "Bergamot · 기기 안 · ")
+      .replace(/Model download (\d+)% · ([\d.]+)\/([\d.]+)MB/g, "모델 다운로드 $1% · $2/$3MB")
+      .replace(/Model download (\d+)%/g, "모델 다운로드 $1%")
       .replace(/Translating visible content/g, "현재 화면 번역 중")
       .replace(/Translating entire page/g, "전체 페이지 번역 중")
       .replace(/Translating selected text/g, "선택 문장 번역 중")
