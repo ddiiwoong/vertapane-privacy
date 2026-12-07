@@ -5,6 +5,17 @@
       "Automatic (Apple Translation on macOS, Amazon Bedrock elsewhere)",
     "Apple 번역 (macOS)": "Apple Translation (macOS)",
     "Bergamot (기기 안 번역)": "Bergamot (on-device)",
+    "Claude Code (macOS)": "Claude Code (macOS)",
+    "Codex CLI (macOS)": "Codex CLI (macOS)",
+    "Kiro CLI (macOS)": "Kiro CLI (macOS)",
+    "Apple 번역은 macOS 15 이상과 네이티브 헬퍼가 필요합니다. Bergamot은 macOS와 Windows에서 고를 수 있고, 모델은 첫 사용 때 내려받아 이 브라우저에 저장합니다. Claude Code·Codex·Kiro CLI는 macOS 헬퍼가 해당 CLI를 호출합니다. 로컬 엔진은 번역 스타일을 적용하지 않습니다.":
+      "Apple Translation needs macOS 15 or later and the native helper. You can choose Bergamot on macOS and Windows; its models are downloaded on first use and stored in this browser. Claude Code, Codex CLI, and Kiro CLI are invoked through the macOS helper. Local engines do not apply the translation style setting.",
+    "AI CLI 번역 엔진": "AI CLI translation engine",
+    "macOS 헬퍼가 선택한 CLI를 비대화형으로 호출합니다. 번역할 텍스트가 해당 CLI 서비스로 전송되며 사용량이나 비용이 발생할 수 있습니다. 도구 실행은 비활성화하지만, 각 CLI에 로그인돼 있어야 합니다.":
+      "The macOS helper invokes the selected CLI non-interactively. Text to translate is sent to that CLI service and usage or charges may apply. Tool execution is disabled, but each CLI must be signed in.",
+    "실행 파일 경로 (선택)": "Executable path (optional)",
+    "비워 두면 자동으로 찾습니다": "Leave empty to find it automatically",
+    "CLI 상태 확인": "Check CLI status",
     "Apple 번역은 macOS 15 이상과 네이티브 헬퍼가 필요합니다. Bergamot은 macOS와 Windows에서 고를 수 있고, 모델은 첫 사용 때 내려받아 이 브라우저에 저장합니다. 로컬 엔진은 번역 스타일을 적용하지 않습니다.":
       "Apple Translation needs macOS 15 or later and the native helper. You can choose Bergamot on macOS and Windows; its models are downloaded on first use and stored in this browser. Local engines do not apply the translation style setting.",
     "macOS 번역 헬퍼": "macOS translation helper",
@@ -60,24 +71,38 @@
       "Settings saved. Using Apple Translation.",
     "설정을 저장했습니다. Bergamot을 사용합니다.":
       "Settings saved. Using Bergamot.",
-    "Amazon Bedrock을 선택하면 번역할 웹사이트 콘텐츠는 사용자가 선택한 AWS 리전의 Amazon Bedrock으로 HTTPS 전송되며, 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다.":
-      "With Amazon Bedrock, website content selected for translation is sent over HTTPS to Amazon Bedrock in your selected AWS regions, and may be retried in the next selected region on failure. With Apple Translation or Bergamot, translation is handled on this device.",
-    "Apple 번역은 VertaPane의 macOS 네이티브 헬퍼로 처리하고, Bergamot은 브라우저에 내려받은 언어 모델로 처리합니다. 두 엔진의 번역 요청에는 페이지 내용을 개발자 서버나 외부 번역 서비스로 보내지 않습니다. Bergamot 모델을 내려받을 때는 Mozilla 모델 저장소에만 접속합니다.":
-      "Apple Translation runs through VertaPane's macOS native helper, and Bergamot runs on the language model downloaded into the browser. Neither engine sends page content to a developer server or an outside translation service. Downloading a Bergamot model contacts only Mozilla's model repository.",
-    "VertaPane은 별도의 개발자 서버를 운영하지 않습니다. Amazon Bedrock을 선택하면 실제 번역 요청은 사용자의 브라우저에서 사용자가 선택한 AWS 리전의 Amazon Bedrock 엔드포인트로 직접 전송됩니다. 여러 리전을 선택한 경우 요청 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다.":
-      "VertaPane does not operate a separate developer server. With Amazon Bedrock, translation requests go directly from your browser to the Amazon Bedrock endpoint in the AWS region you selected, and may be retried in the next selected region on failure. With Apple Translation or Bergamot, translation is handled on this device.",
-    "사용자가 번역을 실행한 선택 문장, 현재 화면 또는 페이지의 표시 텍스트를 처리합니다. 사용자가 자동 번역 기능을 켠 경우 새로 표시되는 텍스트도 번역 요청에 포함될 수 있습니다. Amazon Bedrock을 선택하면 이 텍스트가 AWS로 전송되고, Apple 번역과 Bergamot을 선택하면 이 기기 안에서만 처리합니다.":
-      "Processes the selected sentence, visible content, or displayed page text you choose to translate. If automatic translation is on, newly displayed text can also be included. With Amazon Bedrock this text is sent to AWS; with Apple Translation or Bergamot it is handled only on this device.",
+    "설정을 저장했습니다. AI CLI 엔진을 사용합니다.":
+      "Settings saved. Using the AI CLI engine.",
+    "CLI 엔진을 사용할 수 있습니다.": "The CLI engine is available.",
+    "CLI 상태를 확인할 수 없습니다.": "Could not check the CLI status.",
+    "CLI를 찾을 수 없습니다.": "Could not find the CLI.",
+    "Claude Code 실행 파일을 찾을 수 없습니다. 설정에서 경로를 확인해 주세요.":
+      "Could not find the Claude Code executable. Check its path in settings.",
+    "Codex CLI 실행 파일을 찾을 수 없습니다. 설정에서 경로를 확인해 주세요.":
+      "Could not find the Codex CLI executable. Check its path in settings.",
+    "Kiro CLI 실행 파일을 찾을 수 없습니다. 설정에서 경로를 확인해 주세요.":
+      "Could not find the Kiro CLI executable. Check its path in settings.",
+    "CLI 확인": "Check CLI",
+    "Amazon Bedrock을 선택하면 번역할 웹사이트 콘텐츠는 사용자가 선택한 AWS 리전의 Amazon Bedrock으로 HTTPS 전송되며, 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다. Claude Code·Codex·Kiro CLI를 선택하면 번역 텍스트가 macOS 헬퍼를 통해 해당 CLI로 전달되고 각 CLI 서비스로 전송됩니다.":
+      "With Amazon Bedrock, website content selected for translation is sent over HTTPS to Amazon Bedrock in your selected AWS regions, and may be retried in the next selected region on failure. With Apple Translation or Bergamot, translation is handled on this device. With Claude Code, Codex CLI, or Kiro CLI, the text goes through the macOS helper to that CLI and is sent to its service.",
+    "Apple 번역은 VertaPane의 macOS 네이티브 헬퍼로 처리하고, Bergamot은 브라우저에 내려받은 언어 모델로 처리합니다. 두 엔진의 번역 요청에는 페이지 내용을 개발자 서버나 외부 번역 서비스로 보내지 않습니다. Bergamot 모델을 내려받을 때는 Mozilla 모델 저장소에만 접속합니다. CLI 엔진은 해당 CLI의 계정·요금·데이터 처리 정책이 적용됩니다.":
+      "Apple Translation runs through VertaPane's macOS native helper, and Bergamot runs on the language model downloaded into the browser. Neither engine sends page content to a developer server or an outside translation service. Downloading a Bergamot model contacts only Mozilla's model repository. CLI engines are subject to the account, pricing, and data policies of their respective CLI services.",
+    "VertaPane은 별도의 개발자 서버를 운영하지 않습니다. Amazon Bedrock을 선택하면 실제 번역 요청은 사용자의 브라우저에서 사용자가 선택한 AWS 리전의 Amazon Bedrock 엔드포인트로 직접 전송됩니다. 여러 리전을 선택한 경우 요청 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple 번역과 Bergamot은 이 기기 안에서 처리하고, Claude Code·Codex·Kiro CLI는 각 CLI 서비스로 전송합니다.":
+      "VertaPane does not operate a separate developer server. With Amazon Bedrock, translation requests go directly from your browser to the Amazon Bedrock endpoint in the AWS region you selected, and may be retried in the next selected region on failure. Apple Translation and Bergamot are handled on this device; Claude Code, Codex CLI, and Kiro CLI send text to their respective services.",
+    "사용자가 번역을 실행한 선택 문장, 현재 화면 또는 페이지의 표시 텍스트를 처리합니다. 사용자가 자동 번역 기능을 켠 경우 새로 표시되는 텍스트도 번역 요청에 포함될 수 있습니다. Amazon Bedrock을 선택하면 이 텍스트가 AWS로 전송되고, Apple 번역과 Bergamot을 선택하면 이 기기 안에서만 처리합니다. Claude Code·Codex·Kiro CLI를 선택하면 이 텍스트가 macOS 헬퍼를 통해 해당 CLI로 전달되고 각 CLI 서비스로 전송됩니다.":
+      "Processes the selected sentence, visible content, or displayed page text you choose to translate. If automatic translation is on, newly displayed text can also be included. With Amazon Bedrock this text is sent to AWS; with Apple Translation or Bergamot it is handled only on this device. With Claude Code, Codex CLI, or Kiro CLI, it goes through the macOS helper to that CLI and is sent to its service.",
     "사용자가 Amazon Bedrock으로 실제 번역을 실행하면 번역할 텍스트, 목표 언어, 원문 언어 설정과 문체 설정이 사용자가 선택한 AWS 리전의 Amazon Bedrock으로 HTTPS 전송됩니다. 여러 리전을 선택하면 오류 발생 시 다음 리전으로 동일한 번역 요청을 다시 보낼 수 있습니다. 인증을 위해 사용자가 입력한 API 키가 해당 요청의 Authorization 헤더에 사용됩니다.":
       "When you translate with Amazon Bedrock, the text, target language, source-language setting, and style setting are sent over HTTPS to Amazon Bedrock in your selected AWS regions. With multiple regions selected, the same request may be retried in the next region after an error. The API key you entered is used in the request Authorization header.",
     "Apple 번역을 선택하면 번역할 텍스트는 같은 Mac의 VertaPane 네이티브 헬퍼로 전달되어 Apple의 Translation 프레임워크로 처리합니다. 이 헬퍼는 VertaPane이 설치한 macOS 앱이며, 번역 요청을 외부 서버로 보내지 않습니다. 언어 모델이 설치되어 있지 않으면 macOS가 언어 다운로드를 요청할 수 있습니다.":
       "With Apple Translation, the text goes to VertaPane's native helper on the same Mac and is processed by Apple's Translation framework. The helper is a macOS app installed by VertaPane, and it does not send translation requests to an outside server. If a language model is not installed, macOS may ask to download it.",
     "Bergamot을 선택하면 번역할 텍스트는 확장 프로그램에 포함된 WebAssembly 엔진과 브라우저에 저장된 언어 모델로 처리합니다. 모델을 내려받는 동안에만 Mozilla의 공개 모델 저장소(firefox.settings.services.mozilla.com, firefox-settings-attachments.cdn.mozilla.net)에 접속하며, 이 요청에는 번역할 텍스트를 포함하지 않습니다. 모델을 받은 뒤 번역 내용을 외부로 보내지 않습니다.":
       "With Bergamot, the text is processed by the WebAssembly engine bundled with the extension and the language model stored in the browser. The extension contacts Mozilla's public model repository (firefox.settings.services.mozilla.com, firefox-settings-attachments.cdn.mozilla.net) only while downloading a model, and those requests contain no text to translate. After the model is downloaded, translations are not sent outside.",
+    "Claude Code·Codex·Kiro CLI를 선택하면 번역할 텍스트가 macOS 헬퍼를 통해 사용자가 설치·로그인한 CLI로 전달됩니다. 각 CLI는 자체 인증과 네트워크 연결을 사용하며, 텍스트 처리는 Anthropic, OpenAI, Kiro 등 해당 서비스 제공사의 정책과 요금제의 적용을 받습니다. VertaPane은 이 요청을 중계하는 별도 서버를 운영하지 않습니다.":
+      "With Claude Code, Codex CLI, or Kiro CLI, the text goes through the macOS helper to the CLI you installed and signed in to. Each CLI uses its own authentication and network connection, and the text is handled under the policies and pricing of Anthropic, OpenAI, Kiro, or the relevant provider. VertaPane does not operate a relay server for these requests.",
     "선택적 모델 저장소 접근: Bergamot을 선택하고 모델을 내려받을 때 Mozilla의 모델 목록과 모델 파일에 접속하기 위해 사용":
       "Optional model repository access: used to reach Mozilla's model list and model files when you choose Bergamot and download a model",
-    "네이티브 메시징: Apple 번역을 선택한 경우 같은 Mac의 VertaPane 네이티브 헬퍼와 번역 요청을 주고받기 위해 사용":
-      "Native messaging: used to exchange translation requests with VertaPane's native helper on the same Mac when you choose Apple Translation",
+    "네이티브 메시징: Apple 번역을 선택한 경우 같은 Mac의 VertaPane 네이티브 헬퍼와 번역 요청을 주고받고, CLI 엔진을 선택한 경우 헬퍼가 해당 CLI를 실행하기 위해 사용":
+      "Native messaging: used to exchange Apple Translation requests with VertaPane's native helper on the same Mac, and to let that helper run the selected CLI engine",
     "오프스크린 문서: Bergamot의 WebAssembly 워커를 실행하기 위해 사용":
       "Offscreen document: used to run Bergamot's WebAssembly worker",
     "Bergamot 모델 다운로드 중": "Downloading Bergamot model",
@@ -85,6 +110,9 @@
     "모델을 내려받는 중…": "Downloading model…",
     "네트워크 요청 규칙: Mozilla 모델 CDN이 Chrome 기본 User-Agent를 거부하므로, 모델 파일 요청에만 User-Agent를 VertaPane으로 바꿔 보내기 위해 사용":
       "Network request rule: Mozilla's model CDN rejects Chrome's default User-Agent, so it is changed to VertaPane only for model file requests",
+    "Apple 번역은 페이지 내용을 외부로 보내지 않습니다. 헬퍼 설치 파일을 받아 실행한 뒤 상태를 확인하세요.":
+      "Apple Translation does not send page content off the device. Download the helper installer, run it, then check the status.",
+    "헬퍼 설치 파일 받기": "Download helper installer",
     "페이지와 문맥을 잇는 번역": "Translation that keeps page context",
     "사이드바 열기": "Open side panel",
     "설정": "Settings",

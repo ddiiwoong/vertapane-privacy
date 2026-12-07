@@ -32,7 +32,8 @@
           선택하면 실제 번역 요청은 사용자의 브라우저에서 사용자가 선택한 AWS
           리전의 Amazon Bedrock 엔드포인트로 직접 전송됩니다. 여러 리전을 선택한
           경우 요청 실패 시 다음 선택 리전으로 다시 전송될 수 있습니다. Apple
-          번역과 Bergamot을 선택하면 번역은 이 기기 안에서 처리합니다.
+          번역과 Bergamot은 이 기기 안에서 처리하고, Claude Code·Codex·Kiro
+          CLI는 각 CLI 서비스로 전송합니다.
         </p>
       </section>
 
@@ -56,7 +57,8 @@
                 처리합니다. 사용자가 자동 번역 기능을 켠 경우 새로 표시되는 텍스트도
                 번역 요청에 포함될 수 있습니다. Amazon Bedrock을 선택하면 이 텍스트가
                 AWS로 전송되고, Apple 번역과 Bergamot을 선택하면 이 기기 안에서만
-                처리합니다.
+                처리합니다. Claude Code·Codex·Kiro CLI를 선택하면 이 텍스트가
+                macOS 헬퍼를 통해 해당 CLI로 전달되고 각 CLI 서비스로 전송됩니다.
               </dd>
 
               <dt>Bedrock API 키</dt>
@@ -141,6 +143,13 @@
               보내지 않습니다.
             </p>
             <p>
+              Claude Code·Codex·Kiro CLI를 선택하면 번역할 텍스트가 macOS
+              헬퍼를 통해 사용자가 설치·로그인한 CLI로 전달됩니다. 각 CLI는 자체
+              인증과 네트워크 연결을 사용하며, 텍스트 처리는 Anthropic, OpenAI,
+              Kiro 등 해당 서비스 제공사의 정책과 요금제의 적용을 받습니다.
+              VertaPane은 이 요청을 중계하는 별도 서버를 운영하지 않습니다.
+            </p>
+            <p>
               Amazon Bedrock의 데이터 처리는 사용자의 AWS 계정 설정과 AWS 약관 및
               개인정보 관련 정책의 적용을 받습니다. VertaPane 개발자는 번역 요청을
               중계하는 별도 서버를 운영하지 않으며 데이터를 판매하거나 다른 제3자에게
@@ -204,7 +213,8 @@
               </li>
               <li>
                 네이티브 메시징: Apple 번역을 선택한 경우 같은 Mac의 VertaPane
-                네이티브 헬퍼와 번역 요청을 주고받기 위해 사용
+                네이티브 헬퍼와 번역 요청을 주고받고, CLI 엔진을 선택한 경우
+                헬퍼가 해당 CLI를 실행하기 위해 사용
               </li>
               <li>
                 오프스크린 문서: Bergamot의 WebAssembly 워커를 실행하기 위해 사용
